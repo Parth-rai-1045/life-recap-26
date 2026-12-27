@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="sq">
+      <rect width="128" height="128" rx="30"/>
+    </clipPath>
+    <linearGradient id="pk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#FF5EB0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#sq)">
+    <rect width="128" height="128" fill="url(#pk)"/>
+    <!-- Crisp pop-art sunburst rays -->
+    <g fill="#FF79C1" opacity="0.72" transform="translate(64,64)">
+      <path d="M0,0 L-16,-96 L16,-96 Z"/>
+      <path d="M0,0 L48,-84 L74,-62 Z"/>
+      <path d="M0,0 L94,-24 L94,10 Z"/>
+      <path d="M0,0 L76,58 L50,82 Z"/>
+      <path d="M0,0 L16,96 L-16,96 Z"/>
+      <path d="M0,0 L-50,82 L-76,58 Z"/>
+      <path d="M0,0 L-94,10 L-94,-24 Z"/>
+      <path d="M0,0 L-74,-62 L-48,-84 Z"/>
+    </g>
+    <!-- Inner tilted sticker badge -->
+    <g transform="translate(64,64) rotate(-6)">
+      <rect x="-46" y="-34" width="92" height="72" rx="18" fill="#0D0D0D" transform="translate(3,6)"/>
+      <rect x="-46" y="-34" width="92" height="72" rx="18" fill="#CCFF00" stroke="#0D0D0D" stroke-width="6"/>
+      <text x="0" y="21" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="54" font-weight="900" letter-spacing="-2" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="6" paint-order="stroke fill">'26</text>
+    </g>
+    <!-- Glossy sparkle stars -->
+    <path d="M104 20 L107 28 L115 31 L107 34 L104 42 L101 34 L93 31 L101 28 Z" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="24" cy="28" r="5" fill="#FFD600" stroke="#0D0D0D" stroke-width="2"/>
+    <circle cx="26" cy="102" r="4" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2"/>
+  </g>
+  <rect x="3" y="3" width="122" height="122" rx="28" fill="none" stroke="#0D0D0D" stroke-width="6"/>
+</svg>
